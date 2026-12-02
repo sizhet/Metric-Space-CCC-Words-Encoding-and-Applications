@@ -1,0 +1,39 @@
+{
+  "title": "Metric Space CCC Words Encoding and Applications (MSCWEA)",
+  "description": "<p><strong>Evidence-Linked Euclidean Encoding, Bidirectional Distillation, and Growing Structural Intelligence</strong></p><p>MSCWEA is a specification-first research program exploring the transfer of words-encoding methods to explicit CCC relationships organized through Universal Type and Name (UTN). It proposes evidence-linked Euclidean representations of native metric and relational spaces, with explicit preservation of pre-folding observations, scoring structures, provenance, and encoding residuals.</p><p>The computational framework combines distortion-aware encoding, evidence-linked graph operations, and Euclidean-assisted Two-Phases Localization. Native structural evaluation remains authoritative within its declared scope; geometric proximity and encoding residuals are investigation signals rather than authorization for structural changes.</p><p>The research extends to residual-driven structural evolution, recursive multi-closure intelligence, perspective governance, federated professional Brain Units, cross-BU alignment and reversible integration, Base–Guest intelligence distillation, and bidirectional learning. Incremental encoding, long-tail branching, intelligence preservation, and lifecycle resource costs motivate a proposed multi-population intelligence scaling architecture.</p><p>Additional extensions investigate humanistic concepts and logic as digital computing objects, geopolitical structural maps, non-Euclidean and directional representations, LLM-assisted method distillation, Collective Learning, and the hypothesis of constraint-driven convergent intelligence evolution across biological and digital substrates.</p><p>Version 0.1.0 presents research papers, candidate engineering specifications, documented validation fixtures, theoretical extensions, architecture figures, and an open falsification and MVP validation roadmap. The proposed architecture and comparative performance hypotheses remain subject to empirical validation. This release does not claim a completed production implementation or biological mechanism equivalence.</p><p><em>Encode for computation. Preserve for understanding. Distill for growth. Evolve without losing diversity.</em></p><p>Repository: <a href=\"https://github.com/sizhet/Metric-Space-CCC-Words-Encoding-and-Applications\">MSCWEA on GitHub</a>.</p>",
+  "creators": [
+    {"name": "Tan, Sizhe"}
+  ],
+  "contributors": [
+    {"name": "GPT-Obot", "type": "Other"}
+  ],
+  "version": "0.1.0",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Structural Intelligence",
+    "MSCWEA",
+    "CCC",
+    "Metric Spaces",
+    "Euclidean Encoding",
+    "Words Encoding",
+    "Universal Type and Name",
+    "Multidimensional Scaling",
+    "Minimax Distortion",
+    "Evidence Preservation",
+    "Two-Phases Localization",
+    "Residual-Driven Structural Evolution",
+    "Perspective Governance",
+    "Brain Unit Ecology",
+    "Bidirectional Intelligence Distillation",
+    "Incremental Encoding",
+    "Method Learning",
+    "Multi-Population Intelligence Scaling",
+    "Collective Learning",
+    "Constrained Delta Evolution"
+  ],
+  "notes": "Research attribution: Sizhe Tan & GPT-Obot (AI research and drafting assistance). Initial specification-first research release; proposed algorithms and open validation."
+}

@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this research framework, its specifications, examples, or other research assets, please cite this release."
+title: "Metric Space CCC Words Encoding and Applications"
+type: software
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+  - name: GPT-Obot
+version: "0.1.0"
+repository-code: "https://github.com/sizhet/Metric-Space-CCC-Words-Encoding-and-Applications"
+url: "https://github.com/sizhet/Metric-Space-CCC-Words-Encoding-and-Applications"
+license: Apache-2.0
+abstract: >-
+  Evidence-Linked Euclidean Encoding, Bidirectional Distillation, and Growing
+  Structural Intelligence. MSCWEA is a specification-first research framework
+  exploring the transfer of words encoding methods to explicit CCC metric and
+  relational spaces. It proposes evidence-linked Euclidean representations,
+  minimax distortion control, native evidence preservation, Euclidean-assisted
+  Two-Phases Localization, residual-driven structural evolution, recursive
+  multi-closure intelligence, and perspective governance. The framework extends
+  these ideas to federated professional Brain Units, cross-BU bridging,
+  reversible integration, Base-Guest and bidirectional intelligence distillation,
+  incremental encoding, long-tail branching, and multi-population intelligence
+  scaling. Exploratory extensions address humanistic method computing and
+  constraint-driven convergent intelligence evolution across biological and
+  digital substrates. This initial research release presents proposed algorithms,
+  candidate engineering specifications, documented validation fixtures, and open
+  research questions; it does not claim a validated production implementation
+  or empirical confirmation of the proposed evolutionary hypotheses.
+keywords:
+  - Structural Intelligence
+  - MSCWEA
+  - CCC
+  - Metric Spaces
+  - Euclidean Encoding
+  - Words Encoding
+  - Universal Type and Name
+  - Multidimensional Scaling
+  - Minimax Distortion
+  - Evidence Preservation
+  - Two-Phases Localization
+  - Residual-Driven Structural Evolution
+  - Perspective Governance
+  - Brain Unit Ecology
+  - Bidirectional Intelligence Distillation
+  - Incremental Encoding
+  - Method Learning
+  - Multi-Population Intelligence Scaling
+  - Collective Learning
+  - Constrained Delta Evolution
+# Add date-released after the actual publication date is confirmed.
+# Add doi after Zenodo assigns the version-specific DOI.

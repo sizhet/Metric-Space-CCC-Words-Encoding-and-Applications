@@ -36,7 +36,7 @@ The native structural plane preserves declared observations and evidence; the Eu
 | [RELAY-INVITATION.md](RELAY-INVITATION.md) | Participation and research handoff. |
 | [CHANGELOG.md](CHANGELOG.md) | Release history. |
 | [CITATION.cff](CITATION.cff) | Citation metadata. |
-| [zenodo.json](zenodo.json) | Metadata preparation file; rename to .zenodo.json for Zenodo integration. |
+| [zenodo.json](.zenodo.json) | Metadata preparation file; rename to .zenodo.json for Zenodo integration. |
 | [LICENSE](LICENSE) | Apache-2.0 license text. |
 | [GitHub-Release-Notes-v0.1.0.md](GitHub-Release-Notes-v0.1.0.md) | Release scope and limitations. |
 | [ResearchGate-Description.txt](ResearchGate-Description.txt) | ResearchGate introduction. |
