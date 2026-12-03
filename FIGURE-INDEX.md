@@ -220,3 +220,4 @@ The figures support communication and method transfer. They do not independently
 Related governance documents: [Structural Claims Registry](research/STRUCTURAL-CLAIMS-REGISTRY.md), [Testable Hypotheses](research/TESTABLE-HYPOTHESES.md), [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md), and [MVP Validation Roadmap](research/MVP-VALIDATION-ROADMAP.md).
 
 **Encode for computation. Preserve for understanding. Distill for growth. Evolve without losing diversity. Validate before promotion.**
+
