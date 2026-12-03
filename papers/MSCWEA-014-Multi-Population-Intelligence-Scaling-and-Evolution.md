@@ -60,7 +60,7 @@ A BU retains its native objects and CCC definitions, evidence references, comput
 An ecology transition is a candidate constrained Delta:
 
 $$
-\mathcal E_{t+1}=\operatorname{Commit}(\mathcal E_t,\Delta_t),
+\mathcal E_{t+1}=\mathrm{Commit}(\mathcal E_t,\Delta_t),
 $$
 
 where Commit is permitted only after the relevant authority, compatibility, evidence, preservation and cost gates pass. Rejected or deferred proposals remain traceable. A Delta may change a local BU, add a bridge, branch a perspective, modify a calling policy or propose a joint representation. It need not change every component.

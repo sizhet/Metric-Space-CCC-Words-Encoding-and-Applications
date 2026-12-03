@@ -160,7 +160,7 @@ The Guest supplies candidate intelligence; the Base retains responsibility for q
 For a qualified Guest-to-Base transfer, the intended update is
 
 $$
-B^{+}=\operatorname{Commit}(B,\Delta_{G\to B}).
+B^{+}=\mathrm{Commit}(B,\Delta_{G\to B}).
 $$
 
 The reverse direction can be evaluated independently, with the roles exchanged. Transfer, qualification and assimilation are distinct. An assimilated method should demonstrate appropriate independent use, including guest-disabled evaluation where applicable.

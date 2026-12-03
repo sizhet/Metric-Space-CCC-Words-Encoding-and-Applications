@@ -129,7 +129,7 @@ evidence_ref: comparison:ab:rev1
 
 The registry MUST distinguish fit, held-out, critical, and runtime-audit evaluation sets. Overlap MUST be disclosed. Metrics MUST include pair count, coverage denominator and definition, maximum absolute error, and weighted RMSE when defined:
 
-$$\operatorname{WRMSE}=\sqrt{\frac{\sum q_{ij}R_{ij}^2}{\sum q_{ij}}}.$$
+$$\mathrm{WRMSE}=\sqrt{\frac{\sum q_{ij}R_{ij}^2}{\sum q_{ij}}}.$$
 
 Report unweighted error summaries and critical-pair violations separately. Missing or excluded pairs MUST NOT be counted as zero-error observations. For sparse data, report both evaluated coverage of eligible pairs and coverage of available observations.
 

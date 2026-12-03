@@ -96,7 +96,7 @@ $$L_2(X)=\sum_{(i,j)\in\Omega}q_{ij}(D_{ij}-\|x_i-x_j\|_2)^2.$$
 
 The weighted root mean square error is
 
-$$\operatorname{WRMSE}(X)=\sqrt{L_2(X)/\sum_{\Omega}q_{ij}}.$$
+$$\mathrm{WRMSE}(X)=\sqrt{L_2(X)/\sum_{\Omega}q_{ij}}.$$
 
 Average error is useful for describing typical fit but may conceal severe individual distortions. MSCWEA therefore explicitly investigates the maximum absolute discrepancy:
 
@@ -169,7 +169,7 @@ For a fixed candidate tolerance $\epsilon$, a centered Gram formulation can impo
 
 $$\max(0,D_{ij}-\epsilon)^2\le G_{ii}+G_{jj}-2G_{ij}\le(D_{ij}+\epsilon)^2,$$
 
-with $G\succeq0$, $G\mathbf1=0$ and $\operatorname{rank}(G)\le k$. Without the rank constraint, feasibility is a semidefinite problem for fixed tolerance. Bisection over tolerance can investigate the relaxed optimum. The relaxed optimum is a lower bound for the fixed-dimensional problem; numerical solver status alone is not a rigorous certificate. If a verified feasible Gram matrix has rank at most $k$, its factorization yields a feasible coordinate solution.
+with $G\succeq0$, $G\mathbf1=0$ and $\mathrm{rank}(G)\le k$. Without the rank constraint, feasibility is a semidefinite problem for fixed tolerance. Bisection over tolerance can investigate the relaxed optimum. The relaxed optimum is a lower bound for the fixed-dimensional problem; numerical solver status alone is not a rigorous certificate. If a verified feasible Gram matrix has rank at most $k$, its factorization yields a feasible coordinate solution.
 
 For the MVP, use classical MDS initialization, weighted stress optimization, and a constrained numerical minimax solver with multiple initializations. Compare feasible objective values with analytic or relaxed lower bounds where available. Record the optimizer, stopping conditions, numerical tolerance, seed, dimensionality and constraint violations. A local optimum must not be labeled a proven global optimum.
 

@@ -167,11 +167,11 @@ For an LLM Guest, generated explanations and methods are proposals. Their appare
 
 Given two BUs $A$ and $B$, a directed transaction can be written as
 
-$$A^{v+1}=\operatorname{Commit}_A(A^v,\Delta_{B\rightarrow A}),$$
+$$A^{v+1}=\mathrm{Commit}_A(A^v,\Delta_{B\rightarrow A}),$$
 
 provided all gates pass. A separate transaction can update $B$:
 
-$$B^{w+1}=\operatorname{Commit}_B(B^w,\Delta_{A\rightarrow B}).$$
+$$B^{w+1}=\mathrm{Commit}_B(B^w,\Delta_{A\rightarrow B}).$$
 
 Neither commit requires the other to succeed. The two units can retain different CCC definitions, perspectives, methods and dimensions. A transfer in one direction may expose a new question that becomes a learning demand in the other direction.
 

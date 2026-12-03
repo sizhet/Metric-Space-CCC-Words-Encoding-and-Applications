@@ -67,7 +67,7 @@ When the task does not specify a unique perspective, a preceding control operati
 
 Let $C(q)$ be the Phase 1 candidate set and $T(q)$ the native reference set. Define
 
-$$\operatorname{Recall}_{cand}(q)=\frac{|C(q)\cap T(q)|}{|T(q)|},$$
+$$\mathrm{Recall}_{cand}(q)=\frac{|C(q)\cap T(q)|}{|T(q)|},$$
 
 for nonempty $T(q)$. Empty-target queries are reported separately rather than silently assigned a favorable score. Candidate precision is $|C\cap T|/|C|$ for nonempty $C$.
 
