@@ -253,7 +253,7 @@ Payload families include UTN, CCC, evidence, neighborhood, closure, perspective,
 | Research Calling Path | Reconstructed sequence of research questions, transformations, challenges and candidate method discoveries. |
 | Research Method Transfer | Testing whether extracted research operators improve investigation of independent problems. |
 
-See [EXT-007](extensions/EXT-007-Biological-and-Digital-Constraint-Driven-Convergent-Evolution.md) and [EXT-008](extensions/EXT-008-The-Research-Calling-Path-as-an-MTE-Case-Study.md).
+See [EXT-007](extensions/EXT-007-Biological-and-Digital-Constraint-Driven-Convergent-Evolution.md), [EXT-008](extensions/EXT-008-The-Research-Calling-Path-as-an-MTE-Case-Study.md) and [EXT-009](extensions/EXT-009-Endogenous-Gap-Governance-and-Intelligence-Evolution.md).
 
 ## 12. Research qualification vocabulary
 

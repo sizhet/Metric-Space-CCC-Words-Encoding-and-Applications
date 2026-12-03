@@ -121,6 +121,7 @@ Documented synthetic fixtures illustrate mechanisms and counterexamples under co
 - EXT-006: Assimilation Intelligence and Collective Learning.
 - EXT-007: Biological and digital constraint-driven convergent evolution.
 - EXT-008: Research calling path as an MTE case study.
+- EXT-009：Endogenous GapGovernance and Intelligence Evolution.
 
 The biological extension is a hypothesis about possible functional convergence under shared constraints, not a demonstrated neural implementation of MSCWEA. The humanistic extension does not claim that all values or logical relations admit faithful metric representations.
 

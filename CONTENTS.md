@@ -103,6 +103,7 @@ The native structural plane preserves declared observations and evidence; the Eu
 | [EXT-006 — Assimilation Intelligence and Collective Learning](extensions/EXT-006-Assimilation-Intelligence-and-Collective-Learning.md) | Distinguishes external assistance from retained independent capability. |
 | [EXT-007 — Biological and Digital Constraint Driven Convergent Evolution](extensions/EXT-007-Biological-and-Digital-Constraint-Driven-Convergent-Evolution.md) | Explores a cross-substrate convergence hypothesis, not biological equivalence. |
 | [EXT-008 — The Research Calling Path as an MTE Case Study](extensions/EXT-008-The-Research-Calling-Path-as-an-MTE-Case-Study.md) | Retrospective research-method reconstruction and prospective transfer tests. |
+| [EXT-009 — Endogenous GapGovernance and Intelligence Evolution](extensions/EXT-009-Endogenous-Gap-Governance-and-Intelligence-Evolution.md) | Endogenous Gap Governance and Intelligence Evolution. |
 
 ## 8. Research governance (`research/`)
 
