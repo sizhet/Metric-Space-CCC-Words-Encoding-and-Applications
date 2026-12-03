@@ -192,6 +192,14 @@ Read [MSCWEA-013](papers/MSCWEA-013-Incremental-Encoding-Long-Tail-and-Intellige
 
 See the [extensions index](CONTENTS.md) and [Future Directions](FUTURE-DIRECTIONS.md).
 
+### Endogenous Gap Governance and Intelligence Evolution
+
+[EXT-009 — Endogenous Gap Governance and Intelligence Evolution](extensions/EXT-009-Endogenous-Gap-Governance-and-Intelligence-Evolution.md)
+
+This extension revisits the Calling Graph Gap Bridging problem from the perspective of growing intelligence systems. It proposes that intelligence evolution may generate both new gaps and the mechanisms required to discover, localize, and govern them.
+
+The research direction extends Gap Bridging toward Gap Governance, Gap Learning, and Meta-Method Learning while preserving the openness and diversity of evolving intelligence systems.
+
 ## 11. Repository organization
 
 | Directory | v0.1.0 content | Purpose |
