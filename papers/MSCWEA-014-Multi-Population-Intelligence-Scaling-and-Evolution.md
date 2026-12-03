@@ -178,10 +178,6 @@ $$
 P_{\mathrm{cross}} = \sum_{a < b} n_a n_b.
 $$
 
-$$
-P_{cross}=\sum_{a<b}n_an_b.
-$$
-
 If only $s$ cross-BU observations are needed for a workload, a sparse bridge registry can avoid evaluating many of these pairs. This counting argument is not a runtime complexity guarantee. Overlapping vocabularies, reused observations, approximate algorithms, index construction and bridge discovery change actual cost. A monolithic system can also use sparse observations and hierarchical routing, and must be allowed to do so in a fair baseline.
 
 For example, three disjoint BUs of 100 objects each have 14,850 possible local pairs and 30,000 possible cross pairs. A hypothetical bridge registry of 300 cross observations yields 15,150 recorded pairs if all local pairs are present. This is fewer than the 44,850 pairs of a complete global registry, but it says nothing by itself about recall, task quality or the cost of discovering those 300 bridges.
