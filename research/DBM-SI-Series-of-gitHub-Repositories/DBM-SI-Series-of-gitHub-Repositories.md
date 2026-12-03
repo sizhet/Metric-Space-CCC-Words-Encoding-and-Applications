@@ -373,3 +373,7 @@
     Language Scaling — A New Dimension of AI Intelligence Growth. \
     Repository: https://github.com/sizhet/Language-Mediated-Structural-Intelligence
 
+103. Metric Space CCC Words Encoding and Applications (MSCWEA) - \
+    Evidence-Linked Euclidean Encoding, Bidirectional Distillation, and Growing Structural Intelligence. \
+    Repository: https://github.com/sizhet/Metric-Space-CCC-Words-Encoding-and-Applications 
+
