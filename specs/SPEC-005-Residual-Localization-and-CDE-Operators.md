@@ -216,6 +216,6 @@ These are proposed acceptance tests, not executed results.
 
 The initial MVP SHOULD use a small controlled distance matrix, a residual graph, manually fixed perspectives, a deterministic operator registry and immutable snapshots. Automated source diagnosis, learned operator selection, cross-BU evidence acquisition and recursive perspective evolution are later research stages. A learned controller MUST remain subordinate to qualification and commit gates.
 
-See [SPEC-006](SPEC-006-Perspective-View-Lifecycle-and-Rollback.md), [SPEC-010](SPEC-010-Incremental-Encoding-and-Preservation-Gates.md), [EX-003](../examples/EX-003-UTN-Merge-and-Branch-Investigation-Lab.md), and [Falsification and Negative Results](../research/FALSIFICATION-AND-NEGATIVE-RESULTS.md). These are planned repository-relative references. Formal compatibility with existing SI specifications, runtime implementation and conformance execution remain open.
+See [SPEC-006](SPEC-006-Perspective-View-Lifecycle-and-Rollback.md), [SPEC-010](SPEC-010-Incremental-Encoding-and-Preservation-Gates.md), [EX-003](../examples/EX-003-UTN-Merge-and-Branch-Investigation-Lab.md), and [Falsification and Negative Results](../research/FALSIFICATION-AND-NEGATIVE-RESULTS.md). These are repository-relative references. Formal compatibility with existing SI specifications, runtime implementation and conformance execution remain open.
 
 **Detect the residual. Localize its source. Investigate both directions. Validate the Delta. Preserve the unresolved.**

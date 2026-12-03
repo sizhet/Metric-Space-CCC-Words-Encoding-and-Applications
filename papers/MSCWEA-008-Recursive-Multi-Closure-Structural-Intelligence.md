@@ -144,7 +144,7 @@ A meaningful disagreement between perspectives is not necessarily an encoding er
 
 This is a candidate general pathway for bringing selected humanistic concepts and relationships into digital computation: first express relational structure through UTN, CCC, alignments, and scoring trees; then encode selected comparable observations. It does not require assigning a universal numerical value to a concept such as fairness or trust.
 
-The boundary is important: computable relationships are not necessarily fully quantifiable, and comparable properties are not necessarily rankable. Normative judgment, causal inference, and logical implication require additional native structures. See the planned [EXT-001](../extensions/EXT-001-Humanistic-Concepts-and-Logic-as-Digital-Computing-Objects.md) and [EXT-002](../extensions/EXT-002-Geopolitical-and-Multi-Closure-Structural-Intelligence.md).
+The boundary is important: computable relationships are not necessarily fully quantifiable, and comparable properties are not necessarily rankable. Normative judgment, causal inference, and logical implication require additional native structures. See [EXT-001](../extensions/EXT-001-Humanistic-Concepts-and-Logic-as-Digital-Computing-Objects.md) and [EXT-002](../extensions/EXT-002-Geopolitical-and-Multi-Closure-Structural-Intelligence.md).
 
 ## 10. Multi-closure residual fields
 
@@ -251,7 +251,7 @@ This paper extends [MSCWEA-002](MSCWEA-002-Native-CCC-Metric-and-Relational-Spac
 
 Established research entry points include Jaccard set comparison, hierarchical clustering, overlapping community detection, multidimensional scaling, multilayer networks, and optimal transport. Relevant preliminary references include Borg and Groenen, *Modern Multidimensional Scaling* (2005); Newman, *Networks: An Introduction* (2010); and Kivelä et al., “Multilayer networks,” *Journal of Complex Networks* (2014). These are starting points for related-work investigation, not a comprehensive novelty assessment.
 
-The research contribution sought here is the integration of recursive structural objects, native evidence, perspective-dependent CCC, computational encoding, and reversible evolution. Its value must be established through the planned [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md) and [falsification program](../research/FALSIFICATION-AND-NEGATIVE-RESULTS.md).
+The research contribution sought here is the integration of recursive structural objects, native evidence, perspective-dependent CCC, computational encoding, and reversible evolution. Its value must be established through [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md) and [falsification program](../research/FALSIFICATION-AND-NEGATIVE-RESULTS.md).
 
 **Encode the closure without losing its members.**  
 **Compare the closures without erasing their perspectives.**  

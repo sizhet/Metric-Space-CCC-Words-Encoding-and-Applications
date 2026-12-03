@@ -271,4 +271,4 @@ The central research boundary is the separation between map optimization and nat
 - Borg, I., & Groenen, P. J. F. (2005). *Modern Multidimensional Scaling: Theory and Applications*, 2nd ed. Springer.
 - Settles, B. (2009). *Active Learning Literature Survey*. University of Wisconsin–Madison, Computer Sciences Technical Report 1648.
 
-These are preliminary mathematical and methodological reference points, not a comprehensive literature review or evidence validating ERDSE. Repository cross-references target planned v0.1.0 assets and may not resolve until the release is assembled.
+These are preliminary mathematical and methodological reference points, not a comprehensive literature review or evidence validating ERDSE. Repository cross-references target v0.1.0 assets and may not resolve until the release is assembled.

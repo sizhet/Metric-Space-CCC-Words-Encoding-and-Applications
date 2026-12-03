@@ -137,7 +137,7 @@ The biological extension is a hypothesis about possible functional convergence u
 
 ### Added — Architecture figures and repository navigation
 
-The planned initial inventory includes twelve architecture figures, forty-nine main research texts, fourteen root assets, and two implementation/relay entry documents (seventy-seven assets in total, excluding directories). This is the planned inventory, not a verified filesystem count.
+The initial inventory includes twelve architecture figures, forty-nine main research texts, fourteen root assets, and two implementation/relay entry documents (seventy-seven assets in total, excluding directories). 
 
 Navigation is provided through [README](README.md), [START-HERE](START-HERE.md), [CONTENTS](CONTENTS.md), [GLOSSARY](GLOSSARY.md), [FIGURE-INDEX](FIGURE-INDEX.md), [FUTURE-DIRECTIONS](FUTURE-DIRECTIONS.md), and [RELAY-INVITATION](RELAY-INVITATION.md).
 

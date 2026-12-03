@@ -6,22 +6,22 @@
 **License:** Apache-2.0  
 **Status:** Specification-first research; proposed algorithms; open validation.
 ## 1. How to use this index
-This document indexes the planned v0.1.0 repository. Start with [README](README.md) for the research argument and [START-HERE](START-HERE.md) for a guided reading path. Use this index to locate individual papers, contracts, laboratories, extensions, research records and figures. The inventory is not a claim that every asset has been published, executed or independently validated.
+This document indexes the v0.1.0 repository. Start with [README](README.md) for the research argument and [START-HERE](START-HERE.md) for a guided reading path. Use this index to locate individual papers, contracts, laboratories, extensions, research records and figures. The inventory is not a claim that every asset has been published, executed or independently validated.
 The native structural plane preserves declared observations and evidence; the Euclidean computational plane supports efficient search and visualization; the perspective control plane governs the scope of both. Coordinates are not a substitute for native evidence.
 ## 2. Inventory
 
-| Asset family | Planned count |
+| Asset family | Count |
 |---|---:|
 | Papers | 14 |
 | Specifications | 10 |
 | Examples | 10 |
-| Extensions | 8 |
+| Extensions | 9 |
 | Research governance | 7 |
 | **Research texts** | **49** |
 | Figures | 12 |
 | Root files | 14 |
 | Implementation and relay entry files | 2 |
-| **Total planned files** | **77** |
+| **Total files** | **78** |
 
 ## 3. Root documents
 
@@ -29,7 +29,7 @@ The native structural plane preserves declared observations and evidence; the Eu
 |---|---|
 | [README.md](README.md) | Research overview and motivation. |
 | [START-HERE.md](START-HERE.md) | Reader-specific entry paths. |
-| [CONTENTS.md](CONTENTS.md) | Complete planned asset index (this document). |
+| [CONTENTS.md](CONTENTS.md) | Complete asset index (this document). |
 | [GLOSSARY.md](GLOSSARY.md) | Terminology and semantic boundaries. |
 | [FIGURE-INDEX.md](FIGURE-INDEX.md) | Figure placement, interpretation and review guidance. |
 | [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) | Longer-term research directions. |
@@ -171,7 +171,7 @@ Use the remaining laboratories for targeted adversarial tests. Compare with exha
 
 ## 13. Release and maintenance discipline
 Maintain stable IDs and update relative links whenever a file is renamed. Before release, verify the actual repository inventory, case-sensitive paths, figure references, citation metadata, license, and execution records. Keep proposed claims distinct from mathematical results, documented fixtures and empirical evidence. Do not treat an indexed laboratory as a passed test or an indexed figure as a validated specification. Record unresolved discrepancies in the [residual registry](research/OPEN-RESIDUALS-AND-RELAY.md).
-The index is based on the planned repository layout; full repository link verification is pending. Future Relay Pieces may extend the inventory without silently changing the meaning of earlier release IDs.
+The index is based on the repository layout; full repository link verification is pending. Future Relay Pieces may extend the inventory without silently changing the meaning of earlier release IDs.
 
 ---
 **Encode for computation. Preserve for understanding. Distill for growth. Evolve without losing diversity. Validate before promotion.**

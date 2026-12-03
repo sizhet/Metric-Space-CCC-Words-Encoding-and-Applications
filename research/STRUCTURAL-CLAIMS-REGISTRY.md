@@ -191,6 +191,4 @@ A useful Relay Piece should identify the affected RC revision, the new evidence 
 - [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md)
 - [Falsification and Negative Results](FALSIFICATION-AND-NEGATIVE-RESULTS.md)
 
-Companion links follow the planned release layout; their existence and contents require repository-wide release verification.
-
 **Research principle:** Give every claim an identity, every qualification a scope, every counterexample a durable record, and every revision an accountable path of evolution.

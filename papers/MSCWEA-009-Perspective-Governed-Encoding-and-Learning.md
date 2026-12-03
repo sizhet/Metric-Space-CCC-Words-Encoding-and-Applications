@@ -262,7 +262,7 @@ The initial laboratory may use approximately 100 UTN objects and three manually 
 
 Compare fixed single-view search, exhaustive multi-view search, budget-matched adaptive selection, and native search. Report per-view and aggregate recall, task utility, coverage, latency, maintenance cost, rollback fidelity, false evolution triggers, and unresolved disagreements. Avoid tuning and evaluating on the same task instances.
 
-The proposed architecture is weakened if selection overhead outweighs benefits, if alternative views provide no additional useful coverage, if rollback cannot restore compatible state, or if the learning loop reinforces its own biases. Negative results should be archived in the planned falsification registry.
+The proposed architecture is weakened if selection overhead outweighs benefits, if alternative views provide no additional useful coverage, if rollback cannot restore compatible state, or if the learning loop reinforces its own biases. Negative results should be archived in the falsification registry.
 
 ## 15. Research connections and conclusion
 

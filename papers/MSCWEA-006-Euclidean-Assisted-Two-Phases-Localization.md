@@ -182,7 +182,7 @@ LocalizationResult
 
 The coverage status distinguishes certified complete, empirically calibrated, heuristic partial, and unresolved coverage. These are proposed interface states, not maturity claims. An exclusion certificate records the applicable bound, search completeness, snapshot, and tie policy. Unvisited objects need not be materialized individually in a large system if the search scope and exclusion rule are reproducibly recorded.
 
-A native observation reference resolves to the applicable CCC definition, alignment, scoring tree, pre-folding observations, evidence, and provenance. A vector score is not itself supporting evidence for a native conclusion. See [SPEC-004](../specs/SPEC-004-Two-Phases-Localization-Contract.md) for the planned normative contract.
+A native observation reference resolves to the applicable CCC definition, alignment, scoring tree, pre-folding observations, evidence, and provenance. A vector score is not itself supporting evidence for a native conclusion. See [SPEC-004](../specs/SPEC-004-Two-Phases-Localization-Contract.md) for the normative contract.
 
 ## 10. Operational procedure and failure handling
 

@@ -265,7 +265,7 @@ Open questions include how to qualify anchors across evolving definitions, how t
 
 The next paper, [MSCWEA-012](MSCWEA-012-Base-Guest-and-Bidirectional-Intelligence-Distillation.md), develops an asymmetric alternative: one BU serves as Base, another as Guest, and useful intelligence is selectively assimilated through validated Deltas. Such distillation can operate at shallow integration modes without requiring coordinate unification.
 
-**Related repository contracts and labs:** [SPEC-007](../specs/SPEC-007-Encoding-BU-and-Cross-BU-Bridge-Interfaces.md), [SPEC-008](../specs/SPEC-008-Reversible-Merge-and-Compatibility-Gates.md), [EX-007](../examples/EX-007-Cross-BU-Alignment-and-Bridge-Lab.md), [EX-008](../examples/EX-008-All-in-One-versus-Professional-BU-Lab.md), [Falsification and Negative Results](../research/FALSIFICATION-AND-NEGATIVE-RESULTS.md). These are planned companion artifacts for this release.
+**Related repository contracts and labs:** [SPEC-007](../specs/SPEC-007-Encoding-BU-and-Cross-BU-Bridge-Interfaces.md), [SPEC-008](../specs/SPEC-008-Reversible-Merge-and-Compatibility-Gates.md), [EX-007](../examples/EX-007-Cross-BU-Alignment-and-Bridge-Lab.md), [EX-008](../examples/EX-008-All-in-One-versus-Professional-BU-Lab.md), [Falsification and Negative Results](../research/FALSIFICATION-AND-NEGATIVE-RESULTS.md). These are companion artifacts for this release.
 
 **Preliminary mathematical references:** P. H. Schönemann, “A generalized solution of the orthogonal Procrustes problem,” *Psychometrika*, 31, 1–10 (1966); J. C. Gower, “Generalized Procrustes analysis,” *Psychometrika*, 40, 33–51 (1975); I. Borg and P. J. F. Groenen, *Modern Multidimensional Scaling*, 2nd ed., Springer (2005). A comprehensive related-work review remains open.
 

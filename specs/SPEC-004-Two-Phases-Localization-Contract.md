@@ -226,7 +226,7 @@ All tests below are proposed, not executed. Fixtures MUST pin their snapshots an
 | CT-17 | Native evidence trace | Resolve observation, alignment and evidence or explicit restriction. |
 | CT-18 | Residual-driven correction | Produce investigation, not unauthorized native mutation. |
 
-MVP acceptance requires passing applicable deterministic fixtures before runtime performance claims. The first implementation SHOULD compare exact vector scanning and native-only scanning before introducing ANN, automated perspective selection or distributed BU coordination. [EX-004](../examples/EX-004-Two-Phases-Localization-and-Recall-Lab.md) supplies the planned experimental entry point.
+MVP acceptance requires passing applicable deterministic fixtures before runtime performance claims. The first implementation SHOULD compare exact vector scanning and native-only scanning before introducing ANN, automated perspective selection or distributed BU coordination. [EX-004](../examples/EX-004-Two-Phases-Localization-and-Recall-Lab.md) supplies the experimental entry point.
 
 ## 15. Conclusion and open validation
 

@@ -264,6 +264,4 @@ Related repository documents:
 - [EX-002 — Minimax Distortion and Evidence Drilldown Lab](../examples/EX-002-Minimax-Distortion-and-Evidence-Drilldown-Lab.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Forward references are planned repository assets and become active when those assets are added.
-
 > Visualize for discovery. Resolve for understanding. Verify before evolution.

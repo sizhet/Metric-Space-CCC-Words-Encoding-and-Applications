@@ -146,7 +146,7 @@ Before running an experiment, freeze data splits, native contracts, task scopes,
 
 Prioritize EX-001 and EX-004 for encoding and localization, EX-008 and EX-009 for architecture and distillation, and EX-010 for incremental preservation. Record each result in the claim registry with versioned evidence and explicit residuals.
 
-See [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Structural Claims Registry](STRUCTURAL-CLAIMS-REGISTRY.md), [Testable Hypotheses](TESTABLE-HYPOTHESES.md), [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md), and [Falsification and Negative Results](FALSIFICATION-AND-NEGATIVE-RESULTS.md). The latter files are planned release assets at drafting time.
+See [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Structural Claims Registry](STRUCTURAL-CLAIMS-REGISTRY.md), [Testable Hypotheses](TESTABLE-HYPOTHESES.md), [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md), and [Falsification and Negative Results](FALSIFICATION-AND-NEGATIVE-RESULTS.md). The latter files are release assets at drafting time.
 
 ## 12. Selected references and reading leads
 

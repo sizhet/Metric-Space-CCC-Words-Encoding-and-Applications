@@ -194,18 +194,18 @@ See the [extensions index](CONTENTS.md) and [Future Directions](FUTURE-DIRECTION
 
 ## 11. Repository organization
 
-| Directory | Planned v0.1.0 content | Purpose |
+| Directory | v0.1.0 content | Purpose |
 |---|---:|---|
 | `papers/` | 14 | Research framework and proposed mechanisms |
 | `specs/` | 10 | Candidate engineering contracts |
 | `examples/` | 10 | Bottom-up labs and adversarial fixtures |
-| `extensions/` | 8 | Cross-domain research and open directions |
+| `extensions/` | 9 | Cross-domain research and open directions |
 | `research/` | 7 | Claims, evidence, baselines, validation and falsification |
 | `figures/` | 12 | Conceptual research diagrams |
 | `implementation/` | Entry README | Proposed implementation route |
 | `relay/` | Entry README | Future modular research relays |
 
-The counts describe the planned release inventory, not an automated verification of the repository contents. See [CONTENTS.md](CONTENTS.md) for the detailed file map and [FIGURE-INDEX.md](FIGURE-INDEX.md) for figure placement.
+The counts describe the release inventory, not an automated verification of the repository contents. See [CONTENTS.md](CONTENTS.md) for the detailed file map and [FIGURE-INDEX.md](FIGURE-INDEX.md) for figure placement.
 
 ## 12. Where to start
 

@@ -257,7 +257,7 @@ encoding_bu:
 
 A call response should identify the responding BU and version, task scope, perspective, result type, evidence references, confidence semantics, coverage limitations, and unresolved items. A failed or unsupported call must be distinguishable from a negative CCC judgment. Derived observations should retain their source lineage so repeated exchanges cannot inflate confidence by counting the same evidence as independent support.
 
-The detailed interface and merge gates are planned in [SPEC-007](../specs/SPEC-007-Encoding-BU-and-Cross-BU-Bridge-Interfaces.md) and [SPEC-008](../specs/SPEC-008-Reversible-Merge-and-Compatibility-Gates.md). Existing SI identity and role specifications remain authoritative; conformance is an explicit future task.
+The detailed interface and merge gates are in [SPEC-007](../specs/SPEC-007-Encoding-BU-and-Cross-BU-Bridge-Interfaces.md) and [SPEC-008](../specs/SPEC-008-Reversible-Merge-and-Compatibility-Gates.md). Existing SI identity and role specifications remain authoritative; conformance is an explicit future task.
 
 ## 14. Bottom-up validation and falsification
 

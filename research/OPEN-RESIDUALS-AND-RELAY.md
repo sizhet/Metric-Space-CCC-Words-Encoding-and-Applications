@@ -201,7 +201,7 @@ A relay is ready for review when:
 - A reviewer can distinguish proof, fixture, empirical result and conjecture.
 - The proposed next action, unresolved questions and dependencies are documented.
 
-These are proposed acceptance criteria, not a report that the release has passed them. See the planned [Falsification and Negative Results](FALSIFICATION-AND-NEGATIVE-RESULTS.md) and [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) for complementary governance.
+These are proposed acceptance criteria, not a report that the release has passed them. See [Falsification and Negative Results](FALSIFICATION-AND-NEGATIVE-RESULTS.md) and [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) for complementary governance.
 
 ## 12. Collective Learning invitation
 

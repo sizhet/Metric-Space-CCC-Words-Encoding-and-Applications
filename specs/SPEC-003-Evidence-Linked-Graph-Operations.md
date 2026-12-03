@@ -263,6 +263,6 @@ Related documents:
 - [EX-002 — Minimax Distortion and Evidence Drilldown Lab](../examples/EX-002-Minimax-Distortion-and-Evidence-Drilldown-Lab.md)
 - [EX-003 — UTN Merge and Branch Investigation Lab](../examples/EX-003-UTN-Merge-and-Branch-Investigation-Lab.md)
 
-The proposed interfaces remain subject to formal UTN, Subject-SOS and cross-specification conformance review. Relative links refer to the planned release repository layout.
+The proposed interfaces remain subject to formal UTN, Subject-SOS and cross-specification conformance review. Relative links refer to the release repository layout.
 
 > Query without mutation. Resolve without fabrication. Investigate without premature commitment. Evolve through validated and reversible Deltas.
