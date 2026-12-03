@@ -175,6 +175,10 @@ $$
 The additional cross-BU pairs required by a complete global pair registry are
 
 $$
+P_{\mathrm{cross}} = \sum_{a < b} n_a n_b.
+$$
+
+$$
 P_{cross}=\sum_{a<b}n_an_b.
 $$
 
