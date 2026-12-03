@@ -25,7 +25,7 @@ The versioning convention is inspired by [Keep a Changelog](https://keepachangel
 
 **Prepared:** 2026-12-02  
 **Publication date:** Pending confirmation  
-**DOI:** Pending assignment  
+**DOI:** 10.5281/zenodo.24769983  
 **Research status:** Specification-first research; proposed algorithms; open validation.
 
 ### Release overview
