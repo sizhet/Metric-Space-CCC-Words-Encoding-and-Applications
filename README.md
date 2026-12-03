@@ -289,7 +289,6 @@ See [LICENSE](LICENSE) for Apache-2.0 terms, [CHANGELOG.md](CHANGELOG.md) for re
 
 DOI: 10.5281/zenodo.24769983
 
-10.5281/zenodo.24769983
 ---
 
 ## 📚 DBM-SI Series Navigation
