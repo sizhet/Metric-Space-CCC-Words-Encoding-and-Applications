@@ -281,4 +281,11 @@ See [LICENSE](LICENSE) for Apache-2.0 terms, [CHANGELOG.md](CHANGELOG.md) for re
 
 ---
 
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **Encode for computation. Preserve for understanding. Distill for growth. Evolve without losing diversity. Validate before promotion.**
