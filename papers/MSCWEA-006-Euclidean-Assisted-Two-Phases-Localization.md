@@ -39,7 +39,7 @@ For a native threshold $\tau$, the reference target set is
 
 $$T_\tau(q)=\{w_i\in W:D_i\leq\tau\}.$$
 
-For a native top-$K$ task, the reference set is the first $K$ objects ordered by native distance, with a declared deterministic tie policy. Native eligibility constraints may further restrict either target. Missing or unresolved native observations are not assigned fabricated distances; they are tracked separately.
+For a native top-K task, the reference set is the first $K$ objects ordered by native distance, with a declared deterministic tie policy. Native eligibility constraints may further restrict either target. Missing or unresolved native observations are not assigned fabricated distances; they are tracked separately.
 
 ## 3. Architecture: two phases, one native authority
 
@@ -57,7 +57,7 @@ The output is a candidate collection with retrieval provenance, surrogate scores
 
 Phase 2 resolves each candidate against the specified native snapshot. It checks task eligibility, alignment, scoring-tree dependencies, supporting and opposing evidence, confidence, and the native comparison result. The resulting candidates may be accepted, rejected, deferred, or returned for further investigation.
 
-A native threshold result can be sound for verified candidates while remaining incomplete if Phase 1 missed other candidates. Soundness and completeness must therefore be reported separately. A native top-$K$ ranking over a restricted candidate set is not necessarily the global native top-$K$ ranking.
+A native threshold result can be sound for verified candidates while remaining incomplete if Phase 1 missed other candidates. Soundness and completeness must therefore be reported separately. A native top-K ranking over a restricted candidate set is not necessarily the global native top-K ranking.
 
 ### 3.3 Optional Phase 0 --- perspective localization
 
@@ -73,7 +73,7 @@ for nonempty $T(q)$. Empty-target queries are reported separately rather than si
 
 Candidate recall is especially important because Phase 2 cannot recover a target that it never receives. Candidate precision still matters because false candidates consume native computation. The engineering objective is to reduce the cost of verification while meeting a task-specific recall requirement.
 
-Candidate policies include fixed top-$L$ retrieval, radius retrieval, adaptive expansion, and union with structural or residual-based candidates. Here $L$ is the Phase 1 budget and may exceed the requested final $K$. No fixed oversampling ratio guarantees native recall without additional assumptions.
+Candidate policies include fixed top-L retrieval, radius retrieval, adaptive expansion, and union with structural or residual-based candidates. Here $L$ is the Phase 1 budget and may exceed the requested final $K$. No fixed oversampling ratio guarantees native recall without additional assumptions.
 
 For ANN retrieval, distinguish the ANN recall against exact vector neighbors from the end-to-end candidate recall against native targets. Excellent ANN recall does not repair a poor encoding; excellent encoding does not repair an index that omits required candidates.
 
@@ -95,15 +95,15 @@ Define the lower and upper bounds $\ell_i$ and $u_i$ accordingly. For a threshol
 
 With a uniform certified bound $\epsilon$, exact radius retrieval at $\tau+\epsilon$ contains every native threshold target, since $D_i\leq\tau$ implies $\widehat D_i\leq\tau+\epsilon$.
 
-This is a conditional mathematical guarantee. A maximum residual measured on training observations is not a certified bound for unobserved pairs, future versions, or newly inserted queries. A probabilistic calibration interval must be labeled probabilistic; it does not authorize deterministic exclusion. If no valid bound exists, radius or top-$L$ retrieval is heuristic, and the system must report that coverage is unverified or use a native fallback.
+This is a conditional mathematical guarantee. A maximum residual measured on training observations is not a certified bound for unobserved pairs, future versions, or newly inserted queries. A probabilistic calibration interval must be labeled probabilistic; it does not authorize deterministic exclusion. If no valid bound exists, radius or top-L retrieval is heuristic, and the system must report that coverage is unverified or use a native fallback.
 
 Pair-specific bounds can improve screening, but computing them for every object may itself be expensive. A conservative global or partition-level bound may be useful when supported by the underlying model. Approximate radius search does not automatically inherit the completeness of exact radius search.
 
 ## 6. Distortion-aware native top-K localization
 
-Suppose at least $K$ eligible candidates have been natively verified, and let $b$ be the current $K$th smallest verified native distance. An unverified candidate with a certified lower bound $\ell_i>b$ cannot improve the current top-$K$. Equality must be handled according to the tie policy; a conservative implementation verifies boundary ties.
+Suppose at least $K$ eligible candidates have been natively verified, and let $b$ be the current $K$th smallest verified native distance. An unverified candidate with a certified lower bound $\ell_i>b$ cannot improve the current top-K. Equality must be handled according to the tie policy; a conservative implementation verifies boundary ties.
 
-A sufficient stopping condition for exact native top-$K$ is that every unverified eligible or potentially eligible candidate has a valid lower bound strictly greater than $b$, or has otherwise been safely excluded. This condition applies to the entire search universe, not merely the retrieved ANN candidates.
+A sufficient stopping condition for exact native top-K is that every unverified eligible or potentially eligible candidate has a valid lower bound strictly greater than $b$, or has otherwise been safely excluded. This condition applies to the entire search universe, not merely the retrieved ANN candidates.
 
 A possible implementation uses exact vector ordering and a uniform bound. Once the next unseen vector distance exceeds $b+\epsilon$, all subsequent objects can be excluded by the same bound. Without a valid bound or complete ordering, adaptive expansion can still improve empirical recall but cannot certify exactness.
 
@@ -130,7 +130,7 @@ This constructed example illustrates the screening theorem, not measured retriev
 
 ### 7.2 Ranking inversion
 
-Suppose two candidates have encoded distances 0.20 and 0.23 but native distances 0.26 and 0.19, respectively. Retrieving only the first encoded neighbor misses the native best candidate. The signed residuals are +0.06 and -0.04. Even modest distortion can reverse a close ranking. Consequently, native top-$K$ retrieval must account for the distance margin near the decision boundary, not just global average error.
+Suppose two candidates have encoded distances 0.20 and 0.23 but native distances 0.26 and 0.19, respectively. Retrieving only the first encoded neighbor misses the native best candidate. The signed residuals are +0.06 and -0.04. Even modest distortion can reverse a close ranking. Consequently, native top-K retrieval must account for the distance margin near the decision boundary, not just global average error.
 
 ## 8. Cost model and break-even conditions
 
