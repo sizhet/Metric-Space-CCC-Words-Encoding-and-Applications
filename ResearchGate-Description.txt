@@ -22,4 +22,6 @@ Encode for computation. Preserve for understanding. Distill for growth. Evolve w
 
 Repository: https://github.com/sizhet/Metric-Space-CCC-Words-Encoding-and-Applications
 
+DOI: 10.5281/zenodo.24769983
+
 Keywords: Structural Intelligence; Metric Spaces; Euclidean Encoding; CCC; UTN; Multidimensional Scaling; Minimax Distortion; Two-Phases Localization; Evidence Preservation; Perspective Governance; Method Learning; Bidirectional Distillation; Incremental Encoding; Multi-Population Intelligence Scaling; Collective Learning.
