@@ -101,7 +101,7 @@ Pair-specific bounds can improve screening, but computing them for every object 
 
 ## 6. Distortion-aware native top-K localization
 
-Suppose at least $K$ eligible candidates have been natively verified, and let $b$ be the current $K$th smallest verified native distance. An unverified candidate with a certified lower bound $\ell_i>b$ cannot improve the current top-K. Equality must be handled according to the tie policy; a conservative implementation verifies boundary ties.
+Suppose at least $K$ eligible candidates have been natively verified, and let $b$ be the current Kth smallest verified native distance. An unverified candidate with a certified lower bound $\ell_i>b$ cannot improve the current top-K. Equality must be handled according to the tie policy; a conservative implementation verifies boundary ties.
 
 A sufficient stopping condition for exact native top-K is that every unverified eligible or potentially eligible candidate has a valid lower bound strictly greater than $b$, or has otherwise been safely excluded. This condition applies to the entire search universe, not merely the retrieved ANN candidates.
 
